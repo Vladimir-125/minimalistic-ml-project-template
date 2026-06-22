@@ -7,4 +7,4 @@ def test_resolve_device_explicit_cpu():
 
 def test_resolve_device_auto_returns_valid_device():
     dev = resolve_device("auto")
-    assert dev in ("cpu", "cuda")
+    assert dev in ("cpu", "cuda", "mps")

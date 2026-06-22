@@ -20,9 +20,13 @@ from src.model import Classifier
 
 
 def resolve_device(device: str) -> str:
-    """Resolve 'auto' to 'cuda' when available, else 'cpu'. Pass through otherwise."""
+    """Resolve 'auto' to 'cuda', then Apple Silicon 'mps', else 'cpu'. Pass through otherwise."""
     if device == "auto":
-        return "cuda" if torch.cuda.is_available() else "cpu"
+        if torch.cuda.is_available():
+            return "cuda"
+        if torch.backends.mps.is_available():
+            return "mps"
+        return "cpu"
     return device
 
 

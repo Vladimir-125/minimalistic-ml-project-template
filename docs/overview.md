@@ -46,7 +46,7 @@ BACKBONES["vit_b_16"] = _vit_builder()
 ```
 
 Then set `model.backbone: vit_b_16` in a config. The same pattern applies to any
-custom backbone: return `(features, feature_dim)` and register it.
+custom backbone: return `(backbone_module, feature_dim)` and register it.
 
 ## Why ResNet on MNIST needs a stem tweak
 

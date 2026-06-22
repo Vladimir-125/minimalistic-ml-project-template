@@ -1,0 +1,3 @@
+# Override the base config: swap to a heavier ResNet-50 backbone.
+model:
+  backbone: resnet50

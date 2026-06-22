@@ -1,0 +1,3 @@
+# Override the base config: swap to a lightweight MobileNetV3-Small backbone.
+model:
+  backbone: mobilenet_v3_small

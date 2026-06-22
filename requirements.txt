@@ -1,0 +1,7 @@
+torch
+torchvision
+pyyaml
+tensorboard
+pytest
+ruff
+pre-commit

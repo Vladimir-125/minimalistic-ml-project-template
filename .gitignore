@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+*.ckpt
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/

@@ -73,9 +73,7 @@ class Classifier(nn.Module):
     def __init__(self, backbone_name: str, num_classes: int = 10, pretrained: bool = False):
         super().__init__()
         if backbone_name not in BACKBONES:
-            raise ValueError(
-                f"Unknown backbone '{backbone_name}'. Available: {sorted(BACKBONES)}"
-            )
+            raise ValueError(f"Unknown backbone '{backbone_name}'. Available: {sorted(BACKBONES)}")
         self.backbone, feature_dim = BACKBONES[backbone_name](pretrained)
         self.head = nn.Linear(feature_dim, num_classes)
 

@@ -1,7 +1,9 @@
-torch
-torchvision
-pyyaml
-tensorboard
-pytest
-ruff
-pre-commit
+# Pinned to the versions this template was built and tested against.
+# Update deliberately (e.g. `pip install -U <pkg>` then re-pin) rather than letting them drift.
+torch==2.12.1
+torchvision==0.27.1
+pyyaml==6.0.3
+tensorboard==2.20.0
+pytest==9.1.1
+ruff==0.15.18
+pre-commit==4.6.0
